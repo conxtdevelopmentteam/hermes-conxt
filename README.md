@@ -1,8 +1,9 @@
 # Conxt memory for Hermes Agent
 
-![Conxt: long-term memory your team can trust](docs/banner.png)
+![Conxt: Give your agent memory. Persistent, portable memory across AI agents, models, and sessions.](docs/banner.png)
 
-**Give your agent memory.** Persistent, governed memory for [Hermes Agent](https://github.com/NousResearch/hermes-agent).
+**Give your agent memory.** Persistent, portable memory across AI agents, models, and sessions.
+Every conversation builds on the last with governed memory for [Hermes Agent](https://github.com/NousResearch/hermes-agent).
 Hermes remembers what you decided across sessions, and nothing reaches your team's memory
 until a person approves it.
 
