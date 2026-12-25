@@ -1,11 +1,26 @@
 name: conxt
-version: 0.2.1
-description: "Conxt governed memory: recall before each turn, capture after it, team memory through approval, and agents that live in a Conxt folder."
+version: 0.2.2
+description: "Give your agent memory. Conxt brings persistent personal and approved team memory to Hermes, with recall, capture, and agent folders."
 requires_hermes: ">=0.21.6"
 requires_env:
   - name: CONXT_API_KEY
-    description: "Conxt API key (create one in your Conxt dashboard)"
-    url: "https://conxt.dev"
+    description: "Conxt API key (get one from the Hermes card on Conxt)"
+    url: "https://conxt.dev/connect-ide"
     secret: true
+config_schema:
+  api_key:
+    type: secret
+    env: CONXT_API_KEY
+    label: "Conxt API key"
+    description: "Get your key from the Hermes card at https://conxt.dev/connect-ide."
+    required: true
+provides_tools:
+  - conxt_search
+  - conxt_remember
+  - conxt_propose
+  - conxt_define_agent
+  - conxt_list_agents
+  - conxt_start_run
+  - conxt_finish_run
 hooks:
   - on_session_end

@@ -2,7 +2,7 @@
 
 ![Conxt: long-term memory your team can trust](docs/banner.png)
 
-**Long-term memory for [Hermes Agent](https://github.com/NousResearch/hermes-agent) that a team can trust.**
+**Give your agent memory.** Persistent, governed memory for [Hermes Agent](https://github.com/NousResearch/hermes-agent).
 Hermes remembers what you decided across sessions, and nothing reaches your team's memory
 until a person approves it.
 
@@ -73,6 +73,17 @@ Conxt Team plan.
 
 Each tool gets its own key at [conxt.dev/connect-ide](https://conxt.dev/connect-ide), so you
 can see what Hermes reads and revoke its key without touching your other tools.
+
+### Hermes Desktop
+
+1. Open **Hermes Market**, find **Conxt**, and install (or update) it.
+2. Get a dedicated Conxt key from the Hermes card at [conxt.dev/connect-ide](https://conxt.dev/connect-ide).
+3. Open **Settings → Plugins → Conxt** (or the gear beside Conxt in the installed plugins list). Enter the key in the masked **Conxt API key** field and save it for the intended Hermes profile.
+4. In **Settings → Memory & Context**, select Conxt as the memory provider if it is not already active. Save the selection and start a new chat. If provider selection is unavailable in your build, use the CLI setup below.
+
+On Desktop builds where **Set it up** still opens generic Tools & Keys, use the plugin's gear/settings page directly. The Market key label is not an input. If there is no plugin settings page, use the CLI setup below. The enabled switch alone does not establish authentication or prove memory recall is active.
+
+### CLI
 
 From the [Hermes plugin catalog](https://github.com/NousResearch/hermes-agent/tree/main/plugin-catalog):
 

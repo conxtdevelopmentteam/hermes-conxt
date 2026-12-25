@@ -47,7 +47,7 @@ from agent.secret_scope import get_secret
 
 logger = logging.getLogger(__name__)
 
-VERSION = "0.2.1"
+VERSION = "0.2.2"
 DEFAULT_BASE_URL = "https://mcp.conxt.dev"
 CONFIG_FILE = "conxt.json"
 SOURCE = "hermes"
@@ -416,12 +416,12 @@ class ConxtMemoryProvider(MemoryProvider):
         return bool(get_secret("CONXT_API_KEY"))
 
     def unavailable_reason(self) -> str:
-        return "Set CONXT_API_KEY (create one at https://conxt.dev) or run `hermes memory setup`."
+        return "Set CONXT_API_KEY (create one at https://conxt.dev/connect-ide) or run `hermes memory setup`."
 
     def get_config_schema(self) -> list[dict[str, Any]]:
         return [
             {"key": "api_key", "description": "Conxt API key", "secret": True, "required": True,
-             "env_var": "CONXT_API_KEY", "url": "https://conxt.dev"},
+             "env_var": "CONXT_API_KEY", "url": "https://conxt.dev/connect-ide"},
             {"key": "team_id", "description": "Conxt team id, for team recall and proposals (optional)",
              "default": ""},
         ]
