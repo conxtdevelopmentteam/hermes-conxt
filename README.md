@@ -144,11 +144,20 @@ works on every turn.
 
 ## Development
 
-The tests run the provider against a stand-in Conxt server. They need Hermes on the path:
+The tests run the provider against a stand-in Conxt server. Use a Python
+environment with Hermes and its dependencies installed, and install the
+provider's test dependencies (including PyYAML for the manifest tests):
 
 ```bash
+python -m pip install -r requirements-dev.txt
 PYTHONPATH=/path/to/hermes-agent python -m pytest tests -q
 hermes plugins validate . --install-deps
+```
+
+The manifest contract tests can also run without Hermes:
+
+```bash
+python -m unittest discover -s tests -p test_manifest.py -q
 ```
 
 ## License
